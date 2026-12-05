@@ -144,6 +144,16 @@ h3 { margin-bottom: .6rem; color: var(--navy); font-family: var(--serif); font-s
 .about-callout { padding: 2.1rem; background: #eaf2ed; border-radius: 7px; }
 .about-callout p { color: var(--navy) !important; font-family: var(--serif); font-size: 1.45rem; line-height: 1.4; }
 .callout-mark { display: block; height: 48px; color: var(--teal); font-family: var(--serif); font-size: 4.5rem; line-height: 1; }
+.about-layout { display: block; max-width: 1240px; margin: 0 auto; }
+.story-card { max-width: 1080px; margin: 0 auto; padding: clamp(1.8rem, 4vw, 3.5rem); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 14px 36px rgba(16, 44, 59, .07); }
+.story-heading { max-width: 850px; margin: 0 auto 2rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--line); }
+.story-heading h2 { margin-bottom: .7rem; }
+.story-heading h3 { margin: 0; color: var(--teal-dark); font-family: "Segoe UI", Arial, sans-serif; font-size: .82rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.story-copy { max-width: 850px; margin: 0 auto; }
+.story-copy p { margin-bottom: 1.25rem; color: var(--muted); font-size: 1rem; line-height: 1.85; }
+.story-copy p:first-child { color: var(--navy); font-family: var(--serif); font-size: 1.25rem; line-height: 1.65; }
+.story-copy p:last-child { margin-bottom: 0; }
+.story-note { max-width: 850px; margin: 2rem auto 0; padding: 1.2rem 1.4rem; color: var(--navy) !important; background: var(--teal-pale); border-left: 3px solid var(--teal); border-radius: 0 6px 6px 0; font-size: .92rem; }
 .section-tinted { background: #f2f4ee; }
 .section-tinted .info-card { background: var(--paper); }
 
