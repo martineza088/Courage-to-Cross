@@ -199,3 +199,19 @@ h3 { margin-bottom: .6rem; color: var(--navy); font-family: var(--serif); font-s
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Bridge anxiety information page */
+.topic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 1180px; margin: 0 auto; }
+.topic-card { padding: 1.5rem; background: var(--paper); border: 1px solid var(--line); border-radius: 7px; }
+.topic-number { display: inline-grid; width: 34px; height: 34px; margin-bottom: .9rem; place-items: center; color: var(--teal-dark); background: var(--teal-pale); border-radius: 50%; font-size: .72rem; font-weight: 800; }
+.topic-card h3, .coping-item h3 { margin-bottom: .55rem; }
+.topic-card p, .coping-item p { margin-bottom: 0; color: var(--muted); font-size: .92rem; }
+.topic-card a { color: var(--teal-dark); font-weight: 700; text-underline-offset: 3px; }
+.coping-section { background: #f2f4ee; }
+.coping-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 1180px; margin: 0 auto; }
+.coping-item { display: grid; grid-template-columns: 38px 1fr; gap: 1rem; padding: 1.45rem; background: var(--paper); border: 1px solid var(--line); border-radius: 7px; }
+.coping-mark { display: grid; width: 36px; height: 36px; place-items: center; color: var(--teal-dark); background: var(--teal-pale); border-radius: 50%; font-size: .75rem; font-weight: 800; }
+.empty-topic-section { min-height: 210px; }
+.empty-topic-section .section-heading { margin-bottom: 0; }
+@media (max-width: 900px) { .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) { .topic-grid, .coping-list { grid-template-columns: 1fr; } .coping-item { padding: 1.2rem; } }
